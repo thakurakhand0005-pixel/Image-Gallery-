@@ -1,0 +1,25 @@
+:root { font-family: Arial, sans-serif; color: #172033; background: #f4f6fb; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.hero { padding: 58px 20px 42px; text-align: center; color: white; background: linear-gradient(120deg,#172554,#2563eb); }
+.hero h1 { margin: 8px 0; font-size: clamp(2rem,5vw,3.5rem); }
+.hero p { margin: 8px 0; }
+.eyebrow { letter-spacing: .2em; font-size: .75rem; }
+.container { width: min(1100px, 92%); margin: 30px auto 60px; }
+.filters { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+.filters button { border: 1px solid #cbd5e1; background: white; padding: 10px 20px; border-radius: 30px; cursor: pointer; }
+.filters button.active, .filters button:hover { color: white; background: #2563eb; border-color: #2563eb; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit,minmax(230px,1fr)); gap: 18px; }
+.photo { position: relative; overflow: hidden; min-height: 220px; border-radius: 16px; background: #dbeafe; cursor: pointer; box-shadow: 0 8px 24px #0f172a14; }
+.photo img { width: 100%; height: 260px; display: block; object-fit: cover; transition: transform .35s; }
+.photo:hover img { transform: scale(1.07); }
+.photo span { position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 14px 14px; color: white; font-weight: bold; background: linear-gradient(transparent,#0009); }
+.lightbox { position: fixed; inset: 0; z-index: 5; display: flex; align-items: center; justify-content: center; gap: 20px; padding: 24px; background: #020617ed; }
+.lightbox[hidden] { display: none; }
+.lightbox figure { margin: 0; text-align: center; color: white; }
+.lightbox img { max-width: min(75vw,900px); max-height: 78vh; border-radius: 12px; object-fit: contain; }
+.lightbox figcaption { margin-top: 10px; }
+.close, .arrow { border: 0; color: white; background: #ffffff25; cursor: pointer; border-radius: 50%; }
+.close { position: absolute; top: 20px; right: 24px; width: 44px; height: 44px; font-size: 2rem; }
+.arrow { width: 48px; height: 48px; font-size: 2.5rem; }
+@media (max-width: 560px) { .lightbox { gap: 8px; } .arrow { width: 36px; height: 36px; } .lightbox img { max-width: 68vw; } }
